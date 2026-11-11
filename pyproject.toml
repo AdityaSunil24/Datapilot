@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datapilot"
+version = "0.1.0"
+description = "DataPilot: tool-augmented LLM agent for evidence-verified exploratory data analysis (research prototype)"
+requires-python = ">=3.12"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "scipy>=1.13",
+  "statsmodels>=0.14",
+  "matplotlib>=3.8",
+  "pydantic>=2.7",
+  "sqlglot>=25",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.37"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["datapilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "realdata: end-to-end tests that need the real datasets under data/real (run scripts/fetch_datasets.py first)",
+  "llm: tests that need a live Ollama server (skipped when unavailable)",
+]

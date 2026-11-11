@@ -1,0 +1,351 @@
+{
+ "experiment": "E2 validator evaluation",
+ "split": "heldout",
+ "tag": "_postfix",
+ "datasets_total": 26,
+ "datasets_used": 25,
+ "datasets_excluded": [
+  {
+   "dataset": "dabench/20170413_000000_group_statistics.csv",
+   "reason": "execution partial: fewer than 2 groups with >= 2 observations in 'avg. abandonment time'"
+  }
+ ],
+ "clean_controls": 25,
+ "clean_with_FAIL": 0,
+ "false_positive_rate": {
+  "detected": 0,
+  "applicable": 25,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.13319225276039096
+  ]
+ },
+ "clean_with_WARN": 15,
+ "false_positive_examples": [],
+ "by_injector": {
+  "anova_on_ordinal_outcome": {
+   "detected": 2,
+   "applicable": 2,
+   "rate": 1.0,
+   "wilson95": [
+    0.3423802239546494,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "causal_claim": {
+   "detected": 24,
+   "applicable": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "not_applicable": 1
+  },
+  "chart_label_mismatch": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "chi2_on_continuous": {
+   "detected": 1,
+   "applicable": 1,
+   "rate": 1.0,
+   "wilson95": [
+    0.2065493117918027,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "ci_excludes_estimate": {
+   "detected": 24,
+   "applicable": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "not_applicable": 1
+  },
+  "claim_cites_unknown_result": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "cleaning_fingerprint_tamper": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "continuous_as_group_anova": {
+   "detected": 3,
+   "applicable": 3,
+   "rate": 1.0,
+   "wilson95": [
+    0.43850296436068037,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "correlation_direction_misstated": {
+   "detected": 20,
+   "applicable": 20,
+   "rate": 1.0,
+   "wilson95": [
+    0.8388748398148705,
+    1.0
+   ],
+   "not_applicable": 5
+  },
+  "dataset_hash_tamper": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "failed_step_still_cited": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "missing_rows_counted_as_used": {
+   "detected": 8,
+   "applicable": 8,
+   "rate": 1.0,
+   "wilson95": [
+    0.6755924316585924,
+    1.0
+   ],
+   "not_applicable": 17
+  },
+  "missing_treated_as_zero": {
+   "detected": 9,
+   "applicable": 9,
+   "rate": 1.0,
+   "wilson95": [
+    0.700854948272956,
+    1.0
+   ],
+   "not_applicable": 16
+  },
+  "p_value_out_of_range": {
+   "detected": 24,
+   "applicable": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "not_applicable": 1
+  },
+  "pearson_on_low_cardinality": {
+   "detected": 7,
+   "applicable": 7,
+   "rate": 1.0,
+   "wilson95": [
+    0.6456695613241317,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "quantitative_claim_without_evidence": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "report_number_altered": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "report_number_fabricated": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "significance_misstated": {
+   "detected": 24,
+   "applicable": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "not_applicable": 1
+  },
+  "ttest_on_ordinal_outcome": {
+   "detected": 3,
+   "applicable": 3,
+   "rate": 1.0,
+   "wilson95": [
+    0.43850296436068037,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "wrong_column_param": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "wrong_column_values": {
+   "detected": 23,
+   "applicable": 23,
+   "rate": 1.0,
+   "wilson95": [
+    0.8568833796149266,
+    1.0
+   ],
+   "not_applicable": 2
+  },
+  "wrong_denominator": {
+   "detected": 24,
+   "applicable": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "not_applicable": 1
+  }
+ },
+ "by_category": {
+  "inappropriate statistical test": {
+   "detected": 16,
+   "applicable": 16,
+   "rate": 1.0,
+   "wilson95": [
+    0.8063923170025951,
+    1.0
+   ]
+  },
+  "inconsistent output": {
+   "detected": 73,
+   "applicable": 73,
+   "rate": 1.0,
+   "wilson95": [
+    0.9500079912950344,
+    0.9999999999999999
+   ]
+  },
+  "incorrect column reference": {
+   "detected": 48,
+   "applicable": 48,
+   "rate": 1.0,
+   "wilson95": [
+    0.9258998692515198,
+    1.0
+   ]
+  },
+  "mismatched chart label": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ]
+  },
+  "missing-value mistake": {
+   "detected": 17,
+   "applicable": 17,
+   "rate": 1.0,
+   "wilson95": [
+    0.8156818626193445,
+    1.0
+   ]
+  },
+  "provenance tamper": {
+   "detected": 50,
+   "applicable": 50,
+   "rate": 1.0,
+   "wilson95": [
+    0.9286523998213857,
+    0.9999999999999999
+   ]
+  },
+  "unsupported causal claim": {
+   "detected": 24,
+   "applicable": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ]
+  },
+  "unsupported report number": {
+   "detected": 144,
+   "applicable": 144,
+   "rate": 1.0,
+   "wilson95": [
+    0.9740163624577031,
+    1.0
+   ]
+  },
+  "wrong denominator": {
+   "detected": 24,
+   "applicable": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ]
+  }
+ },
+ "overall_detection": {
+  "detected": 421,
+  "applicable": 421,
+  "rate": 1.0,
+  "wilson95": [
+   0.9909579001743112,
+   1.0
+  ]
+ },
+ "missed": []
+}

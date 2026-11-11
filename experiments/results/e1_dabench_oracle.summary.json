@@ -1,0 +1,13 @@
+{
+ "experiment": "E1 tool accuracy vs DABench key (oracle plans)",
+ "questions": 29,
+ "questions_all_values_match": 28,
+ "labelled_values": 43,
+ "values_match": 42,
+ "value_accuracy": 0.9767441860465116,
+ "wilson95": [
+  0.8794100644159603,
+  0.99588291277121
+ ],
+ "correct_values_with_validator_FAIL": 0
+}

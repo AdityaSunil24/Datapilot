@@ -1,0 +1,346 @@
+{
+ "experiment": "E2 validator evaluation",
+ "split": "dev",
+ "tag": "",
+ "datasets_total": 27,
+ "datasets_used": 27,
+ "datasets_excluded": [],
+ "clean_controls": 27,
+ "clean_with_FAIL": 0,
+ "false_positive_rate": {
+  "detected": 0,
+  "applicable": 27,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.12455503146207125
+  ]
+ },
+ "clean_with_WARN": 22,
+ "false_positive_examples": [],
+ "by_injector": {
+  "anova_on_ordinal_outcome": {
+   "detected": 5,
+   "applicable": 5,
+   "rate": 1.0,
+   "wilson95": [
+    0.5655175313406071,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "causal_claim": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "chart_label_mismatch": {
+   "detected": 26,
+   "applicable": 26,
+   "rate": 1.0,
+   "wilson95": [
+    0.871271076371412,
+    1.0
+   ],
+   "not_applicable": 1
+  },
+  "chi2_on_continuous": {
+   "detected": 2,
+   "applicable": 2,
+   "rate": 1.0,
+   "wilson95": [
+    0.3423802239546494,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "ci_excludes_estimate": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 2
+  },
+  "claim_cites_unknown_result": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "cleaning_fingerprint_tamper": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "continuous_as_group_anova": {
+   "detected": 4,
+   "applicable": 4,
+   "rate": 1.0,
+   "wilson95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ],
+   "not_applicable": 3
+  },
+  "correlation_direction_misstated": {
+   "detected": 17,
+   "applicable": 17,
+   "rate": 1.0,
+   "wilson95": [
+    0.8156818626193445,
+    1.0
+   ],
+   "not_applicable": 10
+  },
+  "dataset_hash_tamper": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "failed_step_still_cited": {
+   "detected": 26,
+   "applicable": 26,
+   "rate": 1.0,
+   "wilson95": [
+    0.871271076371412,
+    1.0
+   ],
+   "not_applicable": 1
+  },
+  "missing_rows_counted_as_used": {
+   "detected": 9,
+   "applicable": 9,
+   "rate": 1.0,
+   "wilson95": [
+    0.700854948272956,
+    1.0
+   ],
+   "not_applicable": 18
+  },
+  "missing_treated_as_zero": {
+   "detected": 10,
+   "applicable": 10,
+   "rate": 1.0,
+   "wilson95": [
+    0.7224671969739421,
+    0.9999999999999999
+   ],
+   "not_applicable": 17
+  },
+  "p_value_out_of_range": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "pearson_on_low_cardinality": {
+   "detected": 8,
+   "applicable": 8,
+   "rate": 1.0,
+   "wilson95": [
+    0.6755924316585924,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "quantitative_claim_without_evidence": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "report_number_altered": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "report_number_fabricated": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "significance_misstated": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "ttest_on_ordinal_outcome": {
+   "detected": 3,
+   "applicable": 3,
+   "rate": 1.0,
+   "wilson95": [
+    0.43850296436068037,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "wrong_column_param": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  },
+  "wrong_column_values": {
+   "detected": 25,
+   "applicable": 25,
+   "rate": 1.0,
+   "wilson95": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_applicable": 2
+  },
+  "wrong_denominator": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "not_applicable": 0
+  }
+ },
+ "by_category": {
+  "inappropriate statistical test": {
+   "detected": 22,
+   "applicable": 22,
+   "rate": 1.0,
+   "wilson95": [
+    0.8513451233948545,
+    1.0
+   ]
+  },
+  "inconsistent output": {
+   "detected": 78,
+   "applicable": 78,
+   "rate": 1.0,
+   "wilson95": [
+    0.9530621895820832,
+    1.0
+   ]
+  },
+  "incorrect column reference": {
+   "detected": 52,
+   "applicable": 52,
+   "rate": 1.0,
+   "wilson95": [
+    0.9312077628655455,
+    1.0
+   ]
+  },
+  "mismatched chart label": {
+   "detected": 26,
+   "applicable": 26,
+   "rate": 1.0,
+   "wilson95": [
+    0.871271076371412,
+    1.0
+   ]
+  },
+  "missing-value mistake": {
+   "detected": 19,
+   "applicable": 19,
+   "rate": 1.0,
+   "wilson95": [
+    0.8318207737404363,
+    0.9999999999999999
+   ]
+  },
+  "provenance tamper": {
+   "detected": 54,
+   "applicable": 54,
+   "rate": 1.0,
+   "wilson95": [
+    0.933586410930963,
+    1.0
+   ]
+  },
+  "unsupported causal claim": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ]
+  },
+  "unsupported report number": {
+   "detected": 152,
+   "applicable": 152,
+   "rate": 1.0,
+   "wilson95": [
+    0.9753502122678277,
+    1.0
+   ]
+  },
+  "wrong denominator": {
+   "detected": 27,
+   "applicable": 27,
+   "rate": 1.0,
+   "wilson95": [
+    0.8754449685379289,
+    1.0
+   ]
+  }
+ },
+ "overall_detection": {
+  "detected": 457,
+  "applicable": 457,
+  "rate": 1.0,
+  "wilson95": [
+   0.9916642506717577,
+   1.0
+  ]
+ },
+ "missed": []
+}

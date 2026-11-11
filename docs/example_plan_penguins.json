@@ -1,0 +1,7 @@
+{"status":"ready","analysis_type":"mixed","question_restatement":"Does flipper length relate to body mass, and do body masses differ by sex?",
+ "assumptions":["complete-case analysis for each test"],
+ "steps":[
+  {"step_id":"s1","purpose":"describe key numeric columns","op":"describe","params":{"columns":["body_mass_g","flipper_length_mm"]}},
+  {"step_id":"s2","purpose":"correlation of flipper and mass","op":"correlation","params":{"x":"flipper_length_mm","y":"body_mass_g"}},
+  {"step_id":"s3","purpose":"scatter chart","op":"chart","params":{"kind":"scatter","x":"flipper_length_mm","y":"body_mass_g"}},
+  {"step_id":"s4","purpose":"mass by sex, Welch t-test","op":"ttest_welch","params":{"value":"body_mass_g","group":"sex"}}]}

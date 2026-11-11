@@ -1,0 +1,43 @@
+{"question": 0, "file": "test_ave.csv", "label": "mean_fare", "expected": "34.65", "computed": 34.64599020979021, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 9, "file": "GODREJIND.csv", "label": "mean_close_price", "expected": "570.68", "computed": 570.6812753036437, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 24, "file": "insurance.csv", "label": "mean_age", "expected": "39.21", "computed": 39.20702541106129, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 26, "file": "insurance.csv", "label": "correlation_coefficient", "expected": "0.07", "computed": 0.0679982268479048, "match": true, "validation": "WARN", "validation_fail_checks": []}
+{"question": 32, "file": "imp.score.ldlr.metabolome.csv", "label": "importance_score_std", "expected": "0.01", "computed": 0.006371802870003805, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 32, "file": "imp.score.ldlr.metabolome.csv", "label": "importance_score_mean", "expected": "0.0", "computed": 0.002652519893899205, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 64, "file": "beauty and the labor market.csv", "label": "std_wage", "expected": "4.66", "computed": 4.660639037864324, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 64, "file": "beauty and the labor market.csv", "label": "mean_wage", "expected": "6.31", "computed": 6.306690474603175, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 71, "file": "microsoft.csv", "label": "mean_volume", "expected": "22607406.19", "computed": 22607406.191235058, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 71, "file": "microsoft.csv", "label": "std_dev_volume", "expected": "8254791.71", "computed": 8254791.709773803, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 73, "file": "microsoft.csv", "label": "correlation_coefficient", "expected": "1.0", "computed": 0.9983898593024414, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 208, "file": "fb_articles_20180822_20180829_df.csv", "label": "compound_mean", "expected": "0.141", "computed": 0.14061445783132528, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 208, "file": "fb_articles_20180822_20180829_df.csv", "label": "compound_std", "expected": "0.899", "computed": 0.8991267106755924, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 216, "file": "ferret-Pitt-2-preinf-lib2-100_sitediffsel.csv", "label": "std_dev", "expected": "1.50", "computed": 1.4994549371764179, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 216, "file": "ferret-Pitt-2-preinf-lib2-100_sitediffsel.csv", "label": "mean", "expected": "4.61", "computed": 4.6094233532431605, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 218, "file": "ferret-Pitt-2-preinf-lib2-100_sitediffsel.csv", "label": "correlation_coefficient", "expected": "0.08", "computed": 0.08133301638819798, "match": true, "validation": "WARN", "validation_fail_checks": []}
+{"question": 320, "file": "0020200722.csv", "label": "mean_eventmsgtype", "expected": "3.98", "computed": 3.9776785714285716, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 351, "file": "test_x.csv", "label": "correlation_coefficient", "expected": "0.32", "computed": 0.32025459383727334, "match": true, "validation": "WARN", "validation_fail_checks": []}
+{"question": 372, "file": "2014_q4.csv", "label": "mean", "expected": "21144.08", "computed": null, "match": false, "validation": "FAIL", "validation_fail_checks": ["execution_status", "step_executed"]}
+{"question": 472, "file": "oecd_education_spending.csv", "label": "mean_value", "expected": "2.58", "computed": 2.5792452830188672, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 474, "file": "oecd_education_spending.csv", "label": "correlation_coefficient", "expected": "0.02", "computed": 0.021553357792172333, "match": true, "validation": "WARN", "validation_fail_checks": []}
+{"question": 506, "file": "hotel_data.csv", "label": "average_reviews", "expected": "1013.53", "computed": 1013.5345316934721, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 517, "file": "titanic.csv", "label": "correlation_pclass_fare", "expected": "-0.55", "computed": -0.5494996199439078, "match": true, "validation": "WARN", "validation_fail_checks": []}
+{"question": 526, "file": "titanic_test.csv", "label": "correlation_coefficient", "expected": "-0.58", "computed": -0.5771473123362405, "match": true, "validation": "WARN", "validation_fail_checks": []}
+{"question": 542, "file": "abalone.csv", "label": "mean_length", "expected": "0.52", "computed": 0.5239920995930094, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 551, "file": "tree.csv", "label": "mean_dbh_cm", "expected": "37.96", "computed": 37.961150469579415, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 643, "file": "random_stock_data.csv", "label": "std_volume", "expected": "36218.68", "computed": 36218.67522229427, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 643, "file": "random_stock_data.csv", "label": "min_volume", "expected": "4440", "computed": 4440.0, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 643, "file": "random_stock_data.csv", "label": "max_volume", "expected": "478003", "computed": 478003.0, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 643, "file": "random_stock_data.csv", "label": "mean_volume", "expected": "32529.47", "computed": 32529.466666666667, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 649, "file": "DES=+2006261.csv", "label": "mean_x", "expected": "-259162995.016", "computed": -259162995.0163002, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 649, "file": "DES=+2006261.csv", "label": "std_dev_x", "expected": "53529181.172", "computed": 53529181.171648875, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 650, "file": "DES=+2006261.csv", "label": "correlation_coefficient", "expected": "-0.868", "computed": -0.8676296506156718, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 657, "file": "YAHOO-BTC_USD_D.csv", "label": "median_close", "expected": "3599.77", "computed": 3599.765869, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 657, "file": "YAHOO-BTC_USD_D.csv", "label": "std_close", "expected": "4113.51", "computed": 4113.505714212347, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 657, "file": "YAHOO-BTC_USD_D.csv", "label": "mean_close", "expected": "4349.27", "computed": 4349.266823365977, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 659, "file": "YAHOO-BTC_USD_D.csv", "label": "correlation_high_low", "expected": "1.0", "computed": 0.9976097625633921, "match": true, "validation": "WARN", "validation_fail_checks": []}
+{"question": 666, "file": "my_test_01.csv", "label": "std_dev", "expected": "1.2210", "computed": 1.2209690905546158, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 666, "file": "my_test_01.csv", "label": "mean_value", "expected": "2.1226", "computed": 2.1225820930232557, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 719, "file": "auto-mpg.csv", "label": "median_mpg", "expected": "22.75", "computed": 22.75, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 719, "file": "auto-mpg.csv", "label": "mean_mpg", "expected": "23.45", "computed": 23.445918367346938, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 737, "file": "Credit.csv", "label": "mean_income", "expected": "45.22", "computed": 45.218885, "match": true, "validation": "PASS", "validation_fail_checks": []}
+{"question": 737, "file": "Credit.csv", "label": "std_dev_income", "expected": "35.24", "computed": 35.244273165070524, "match": true, "validation": "PASS", "validation_fail_checks": []}

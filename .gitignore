@@ -1,0 +1,11 @@
+# local state and secrets
+.env
+data/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+# run folders contain absolute local paths and result tables: do not publish them
+data/runs/
