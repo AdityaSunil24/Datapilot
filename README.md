@@ -54,6 +54,7 @@ python -m datapilot.cli rerun    --run-dir <run dir>        # reproduce + diff
   tables (at most 12 rows each), never the raw table; with a hosted model these leave your machine.
 * Run folders under `data/runs/` contain absolute local paths and result tables: do not publish them (`.gitignore` excludes `data/`).
 
+
 ## Tests
 ```
 pytest -q                       # everything
